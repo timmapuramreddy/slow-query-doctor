@@ -156,6 +156,8 @@ pytest                            # the database test is skipped if SQD_DATABASE
 
 Open pull requests against `main`. Keep each PR to one change, and run the three checks above locally before you push.
 
+Every non-draft PR gets an automatic code review. Mark a PR as draft if it is not ready for review yet.
+
 ## License
 
 MIT
